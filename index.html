@@ -4,12 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Martín Carvajal | Compositor</title>
-    <!-- Fuente elegante para el sitio -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Enlace al Favicon del sitio -->
-<link rel="icon" type="image/x-icon" href="IMG/favicom.jpeg">
+    <link rel="icon" type="image/x-icon" href="IMG/favicom.jpeg">
     
-    <!-- ESTILOS CSS INTEGRADOS (Garantiza que funcione sin archivos externos) -->
     <style>
         :root {
             --bg-color: #0d0f12;
@@ -329,102 +326,105 @@
             font-size: 0.9rem;
             color: var(--text-muted);
         }
+
         /* ==========================================================================
-   ESTILOS DE LA SECCIÓN DE CONTACTO
-   ========================================================================== */
+           ESTILOS DE LA SECCIÓN DE CONTACTO
+           ========================================================================== */
 
-.contact-intro {
-    margin-bottom: 30px;
-    color: #9ca3af; /* Texto secundario atenuado */
-}
+        .contact-intro {
+            margin-bottom: 30px;
+            color: #9ca3af;
+        }
 
-.social-links-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    width: 100%;
-    margin-top: 20px;
-}
+        /* Cambiado de repeat(3, 1fr) a repeat(4, 1fr) para acomodar GitHub */
+        .social-links-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            width: 100%;
+            margin-top: 20px;
+        }
 
-/* Tarjeta base: Distribución horizontal con logo a la izquierda */
-.social-card {
-    display: flex;
-    flex-direction: row;
-    align-items: center;       /* Centra verticalmente el icono con el texto */
-    gap: 15px;                 /* Distancia exacta entre el icono y el texto */
-    padding: 15px 20px;
-    background: rgba(255, 255, 255, 0.02); /* Fondo oscuro semitransparente */
-    border: 1px solid #242936;            /* Borde sutil a tono con la web */
-    border-radius: 12px;
-    text-decoration: none;     /* Quita el subrayado de enlace */
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
+        /* Tarjeta base: Distribución horizontal con logo a la izquierda */
+        .social-card {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 12px; /* Reducido un poquito para que entre mejor en pantallas intermedias */
+            padding: 15px 15px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid #242936;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
 
-/* --- Efectos Hover Personalizados (Iluminación de borde sutil) --- */
-.social-card:hover {
-    transform: translateY(-3px); /* Pequeño salto flotante hacia arriba */
-}
+        /* --- Efectos Hover Personalizados --- */
+        .social-card:hover {
+            transform: translateY(-3px);
+        }
 
-.social-card.instagram:hover {
-    border-color: #e1306c;
-    background: rgba(225, 48, 108, 0.03);
-    box-shadow: 0 4px 20px rgba(225, 48, 108, 0.12);
-}
+        .social-card.instagram:hover {
+            border-color: #e1306c;
+            background: rgba(225, 48, 108, 0.03);
+            box-shadow: 0 4px 20px rgba(225, 48, 108, 0.12);
+        }
 
-.social-card.gmail:hover {
-    border-color: #ea4335;
-    background: rgba(234, 67, 53, 0.03);
-    box-shadow: 0 4px 20px rgba(234, 67, 53, 0.12);
-}
+        .social-card.gmail:hover {
+            border-color: #ea4335;
+            background: rgba(234, 67, 53, 0.03);
+            box-shadow: 0 4px 20px rgba(234, 67, 53, 0.12);
+        }
 
-.social-card.linkedin:hover {
-    border-color: #0077b5;
-    background: rgba(0, 119, 181, 0.03);
-    box-shadow: 0 4px 20px rgba(0, 119, 181, 0.12);
-}
+        .social-card.linkedin:hover {
+            border-color: #0077b5;
+            background: rgba(0, 119, 181, 0.03);
+            box-shadow: 0 4px 20px rgba(0, 119, 181, 0.12);
+        }
 
-/* --- Control estricto de los iconos en tamaño pequeño --- */
-.social-card-img {
-    width: 26px;
-    height: 26px;
-    object-fit: contain;       /* Evita que las imágenes se deformen */
-    flex-shrink: 0;            /* Impide que el icono se achique si el texto es largo */
-}
+        /* Nuevo estilo hover para GitHub */
+        .social-card.github:hover {
+            border-color: #24292e;
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+        }
 
-/* Contenedor del bloque de texto */
-.social-card-text {
-    display: flex;
-    flex-direction: column;
-    text-align: left;          /* Forzar alineación a la izquierda */
-}
+        .social-card-img {
+            width: 26px;
+            height: 26px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
 
-/* Título principal de la red */
-.social-card-text strong {
-    font-size: 0.95rem;
-    color: #ffffff;
-    font-weight: 600;
-    line-height: 1.3;
-}
+        .social-card-text {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
 
-/* Subtexto (el nombre de usuario o mail) */
-.social-card-text span {
-    font-size: 0.85rem;
-    color: #9ca3af;
-    font-weight: 400;
-}
+        .social-card-text strong {
+            font-size: 0.95rem;
+            color: #ffffff;
+            font-weight: 600;
+            line-height: 1.3;
+        }
 
-/* ==========================================================================
-   DISEÑO RESPONSIVE (ADAPTABILIDAD A CELULARES)
-   ========================================================================== */
-@media (max-width: 768px) {
-    /* En pantallas chicas, las tarjetas se apilan una debajo de otra prolijamente */
-    .social-links-grid {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-}
+        .social-card-text span {
+            font-size: 0.85rem;
+            color: #9ca3af;
+            font-weight: 400;
+        }
 
-        /* --- Adaptabilidad (Responsive) --- */
+        /* ==========================================================================
+           DISEÑO RESPONSIVE (ADAPTABILIDAD A CELULARES)
+           ========================================================================== */
+        @media (max-width: 900px) {
+            /* En tablets o pantallas medianas se divide en 2 columnas */
+            .social-links-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         @media (max-width: 768px) {
             .header-flex {
                 flex-direction: column;
@@ -455,57 +455,61 @@
                 flex-direction: column;
                 gap: 5px;
             }
-           /* Estilo para el switch de idioma directo */
-.lang-switch-btn {
-    color: var(--text-muted);
-    text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 700;
-    padding: 3px 8px;
-    border: 1px solid var(--border-color);
-    border-radius: 6px;
-    transition: all 0.3s ease;
-}
 
-.lang-switch-btn:hover {
-    color: var(--text-main) !important;
-    border-color: var(--accent-color);
-    background-color: rgba(79, 70, 229, 0.1);
-    box-shadow: 0 0 10px rgba(79, 70, 229, 0.2);
-}
+            /* En celulares se apilan verticalmente de a una */
+            .social-links-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .lang-switch-btn {
+                color: var(--text-muted);
+                text-decoration: none;
+                font-size: 0.85rem;
+                font-weight: 700;
+                padding: 3px 8px;
+                border: 1px solid var(--border-color);
+                border-radius: 6px;
+                transition: all 0.3s ease;
+            }
+
+            .lang-switch-btn:hover {
+                color: var(--text-main) !important;
+                border-color: var(--accent-color);
+                background-color: rgba(79, 70, 229, 0.1);
+                box-shadow: 0 0 10px rgba(79, 70, 229, 0.2);
+            }
         }
     </style>
 </head>
 <body>
 
-    <!-- Encabezado / Navegación -->
     <header>
         <div class="container header-flex">
             <div class="logo">
                 <span class="name">Martín Carvajal</span>
                 <span class="title">Compositor</span>
             </div>
-<nav>
-    <ul>
-        <li><a href="#biografia">Biografía</a></li>
-        <li><a href="#trayectoria">Trayectoria</a></li>
-        <li><a href="#obras">Obras y Estrenos</a></li>
-        <li><a href="#discografia">Discografía</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-        
-        <li>
-            <a href="https://translate.google.com/translate?sl=es&tl=en&u=https://lordofthekeyboard.github.io/Portfolio/" 
-               target="_blank" 
-               class="lang-switch-btn">
-               EN
-            </a>
-        </li>
-    </ul>
-</nav>
+            <nav>
+                <ul>
+                    <li><a href="#biografia">Biografía</a></li>
+                    <li><a href="#trayectoria">Trayectoria</a></li>
+                    <li><a href="#obras">Obras y Estrenos</a></li>
+                    <li><a href="#discografia">Discografía</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    
+                    <li>
+                        <a href="https://translate.google.com/translate?sl=es&tl=en&u=https://lordofthekeyboard.github.io/Portfolio/" 
+                           target="_blank" 
+                           class="lang-switch-btn">
+                            EN
+                        </a>
+                    </li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <!-- Sección Principal / Hero -->
     <section class="hero">
         <div class="container hero-content">
             <h1>Creación Sonora & Medios Digitales</h1>
@@ -513,10 +517,8 @@
         </div>
     </section>
 
-    <!-- Contenedor Principal de Contenido -->
     <main class="container">
         
-        <!-- Sección Biografía con Imagen Integrada -->
         <section id="biografia" class="section bio-grid">
             <div class="bio-image-container">
                 <img src="IMG/a.jpeg" alt="Martín Carvajal" class="bio-photo">
@@ -528,7 +530,6 @@
             </div>
         </section>
 
-        <!-- Sección Trayectoria -->
         <section id="trayectoria" class="section grid">
             <div class="card">
                 <h3>Investigación y Docencia</h3>
@@ -543,7 +544,6 @@
             </div>
         </section>
 
-        <!-- Sección Obras y Proyectos -->
         <section id="obras" class="section card">
             <h2>Producción Artística</h2>
             <p>Martín ha compuesto y estrenado obras para diversas agrupaciones instrumentales, así como música con técnica mixta y obras electroacústicas en formato multicanal, presentadas en diversos espacios de la ciudad de Córdoba y Buenos Aires.
@@ -566,14 +566,12 @@
             </div>
         </section>
 
-        <!-- Sección: Discografía (Vinculada a cada link de Bandcamp) -->
         <section id="discografia" class="section card">
             <h2>Discografía</h2>
             <p class="discography-intro">Haz clic sobre las carátulas para escuchar los trabajos en Bandcamp:</p>
             
             <div class="disco-grid">
                 
-                <!-- 1. Memorias -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/memorias" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -583,7 +581,6 @@
                     <h5>Memorias</h5>
                 </div>
 
-                <!-- 2. Postales de lo Desconocido -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/postales-de-lo-desconocido" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -593,7 +590,6 @@
                     <h5>Postales de lo Desconocido</h5>
                 </div>
 
-                <!-- 3. Mushihime -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/mushihime" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -603,7 +599,6 @@
                     <h5>Mushihime</h5>
                 </div>
 
-                <!-- 4. Endless Summer -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/endless-summer-music-for-sunsets-and-drones" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -614,7 +609,6 @@
                     <span class="alias">A.K.A. Electro Jellyfish</span>
                 </div>
 
-                <!-- 5. Ultra Midnight Pleasure -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/ultra-midnight-pleasure-single" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -625,7 +619,6 @@
                     <span class="alias">A.K.A. Electro Jellyfish</span>
                 </div>
 
-                <!-- 6. Textura de repetición -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/-" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -635,7 +628,6 @@
                     <h5>テ ク ス チ ャ の 重 複</h5>
                 </div>
 
-                <!-- 7. Hygge -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/hygge" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -645,7 +637,6 @@
                     <h5>Hygge</h5>
                 </div>
 
-                <!-- 8. Detrás del Sol -->
                 <div class="disco-item">
                     <a href="https://martin-carvajal.bandcamp.com/album/detr-s-del-sol" target="_blank" class="album-link">
                         <div class="album-cover-wrapper">
@@ -662,59 +653,57 @@
             </div>
         </section>
 
-            
-         
-
-               
     </main>
+
     <section id="contacto" class="section">
-    <div class="container card"> <h2>Contacto</h2>
-        <p class="contact-intro">Podés comunicarte directamente a través de mis redes sociales o por email:</p>
-        
-        <div class="social-links-grid">
-            <a href="https://www.instagram.com/martin.t.xo/" target="_blank" class="social-card instagram">
-                <img src="IMG/instagram.png" alt="Instagram" class="social-card-img">
-                <div class="social-card-text">
-                    <strong>Instagram</strong>
-                    <span>@martin.t.xo</span>
-                </div>
-            </a>
-
-            <a href="mailto:tu-correo@gmail.com" class="social-card gmail">
-                <img src="IMG/gmail.png" alt="Gmail" class="social-card-img">
-                <div class="social-card-text">
-                    <strong>Correo Electrónico</strong>
-                    <span>lordofthekeyboard@gmail.com</span>
-                </div>
-            </a>
+        <div class="container card"> 
+            <h2>Contacto</h2>
+            <p class="contact-intro">Podés comunicarte directamente a través de mis redes sociales o por email:</p>
             
-            <a href="https://www.linkedin.com/in/mart%C3%ADn-carvajal-1a1520360/" target="_blank" class="social-card linkedin">
-                <img src="IMG/linkedin.png" alt="LinkedIn" class="social-card-img">
-                <div class="social-card-text">
-                    <strong>LinkedIn</strong>
-                    <span>Perfil Profesional</span>
-                </div>
-            </a>
-        </div>
-    </div>
-</section>
+            <div class="social-links-grid">
+                <a href="https://www.instagram.com/martin.t.xo/" target="_blank" class="social-card instagram">
+                    <img src="IMG/instagram.png" alt="Instagram" class="social-card-img">
+                    <div class="social-card-text">
+                        <strong>Instagram</strong>
+                        <span>@martin.t.xo</span>
+                    </div>
+                </a>
 
-    <!-- Pie de página -->
+                <a href="mailto:lordofthekeyboard@gmail.com" class="social-card gmail">
+                    <img src="IMG/gmail.png" alt="Gmail" class="social-card-img">
+                    <div class="social-card-text">
+                        <strong>Correo Electrónico</strong>
+                        <span>lordofthekeyboard@gmail.com</span>
+                    </div>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/mart%C3%ADn-carvajal-1a1520360/" target="_blank" class="social-card linkedin">
+                    <img src="IMG/linkedin.png" alt="LinkedIn" class="social-card-img">
+                    <div class="social-card-text">
+                        <strong>LinkedIn</strong>
+                        <span>Perfil Profesional</span>
+                    </div>
+                </a>
+
+                <a href="https://github.com/lordofthekeyboard" target="_blank" class="social-card github">
+                    <img src="IMG/github.png" alt="GitHub" class="social-card-img">
+                    <div class="social-card-text">
+                        <strong>GitHub</strong>
+                        <span>lordofthekeyboard</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <footer>
         <div class="container footer-content">
             <p>&copy; 2026 Martín Carvajal. Todos los derechos reservados.</p>
         </div>
-
     </footer>
 
-    <!-- ==========================================================================
-       ANEXO DE AUDIO EN MP3 (Control de reproducción al entrar)
-       ========================================================================== -->
-    
-    <!-- Etiqueta de audio oculta. Reemplaza "tu-audio.mp3" por el nombre exacto de tu archivo -->
     <audio id="bg-audio" src="IMG/intro.mp3" loop></audio>
 
-    <!-- Botón flotante de control (Se muestra si el navegador bloquea el autoplay) -->
     <div id="audio-control-container" style="position: fixed; bottom: 20px; right: 20px; z-index: 2000; background: #161a22; border: 1px solid #242936; padding: 10px 15px; border-radius: 30px; display: flex; align-items: center; gap: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
         <span style="font-size: 0.8rem; color: #9ca3af; font-family: 'Inter', sans-serif;">Música de fondo</span>
         <button id="audio-btn" style="background: #4f46e5; color: #ffffff; border: none; padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: background 0.3s ease;">
@@ -726,18 +715,16 @@
         const audio = document.getElementById('bg-audio');
         const audioBtn = document.getElementById('audio-btn');
 
-        // Función para actualizar el texto del botón según el estado del audio
         function updateButtonText() {
             if (audio.paused) {
                 audioBtn.textContent = 'Play';
                 audioBtn.style.background = '#4f46e5';
             } else {
                 audioBtn.textContent = 'Pausa';
-                audioBtn.style.background = '#e11d48'; // Color rojo suave para la pausa
+                audioBtn.style.background = '#e11d48'; 
             }
         }
 
-        // Evento para el botón de Play/Pausa
         audioBtn.addEventListener('click', () => {
             if (audio.paused) {
                 audio.play();
@@ -747,15 +734,11 @@
             updateButtonText();
         });
 
-        // Intentar reproducir automáticamente al cargar la página
         window.addEventListener('DOMContentLoaded', () => {
-            // Un pequeño retraso ayuda a que algunos navegadores procesen la intención
             setTimeout(() => {
                 audio.play().then(() => {
-                    // Si el navegador permitió el autoplay con sonido
                     updateButtonText();
                 }).catch((error) => {
-                    // Si el navegador bloqueó el autoplay (situación normal)
                     console.log("Autoplay bloqueado por el navegador. Esperando interacción del usuario.");
                     updateButtonText();
                 });
